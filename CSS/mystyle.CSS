@@ -1,0 +1,683 @@
+/*navbar css*/
+.navbar ul {
+    background-color: #d08398;
+}
+
+.navbar ul {
+    list-style-type: none;
+    height: 50px;
+    padding-left: 1200px;
+    padding-top: 10px;
+
+}
+
+.navbar li {
+    border: 2px solid white;
+    width: 50px;
+    height: 30px;
+    border-radius: 5px;
+    padding-left: 7px;
+    padding-top: 7px;
+    border: none;
+
+}
+
+.navbar a {
+    color: white;
+    font-size: x-large;
+    text-decoration: none;
+}
+
+.navbar li:hover {
+    border: 2px solid white;
+    border-radius: 5px;
+    padding-left: 7px;
+    padding-top: 7px;
+    width: 20%;
+}
+
+/*ims,home page image css */
+#homePageimage {
+    position: relative;
+    margin-top: -16px;
+}
+
+#ims {
+    position: absolute;
+    top: 300px;
+}
+
+#ims h1 {
+    color: #d08398;
+    font-size: 50px;
+}
+
+#ims h2 {
+    color: #d08398;
+    padding-top: 20px;
+    margin-top: -35px;
+}
+
+#ims p {
+    color: white;
+}
+
+.layer {
+    position: absolute;
+    width: 99%;
+    height: 600px;
+    background-color: black;
+    top: 76px;
+    opacity: 0.5;
+}
+
+/*icon css*/
+.icons {
+    display: flex;
+    text-align: center;
+}
+
+.icons i {
+    font-size: 50px;
+    border: 2px solid #d08398;
+    border-radius: 100%;
+    height: 50px;
+    width: 50px;
+    padding: 20px;
+    color: white;
+    background-color: #d08398;
+    margin-top: 5px;
+}
+
+#icon1 {
+    margin-left: 170px;
+    margin-top: 20px;
+}
+
+#icon1:hover {
+    border-top: 2px solid #d08398;
+    border-bottom: 2px solid #d08398;
+}
+
+#icon2 {
+    margin-left: 270px;
+    margin-top: 20px;
+}
+
+#icon2:hover {
+    border-top: 2px solid #d08398;
+    border-bottom: 2px solid #d08398;
+}
+
+#icon3 {
+    margin-left: 267px;
+    margin-top: 20px;
+}
+
+#icon3:hover {
+    border-top: 2px solid #d08398;
+    border-bottom: 2px solid #d08398;
+}
+
+/*notified of any updtes sectoin css*/
+.updtes {
+    display: flex;
+    background-color: #e1dede;
+    height: 300px;
+    margin-top: 10px;
+}
+
+#Notified {
+    margin-top: 70px;
+    margin-left: 150px;
+}
+
+iframe {
+    margin-top: 65px;
+    margin-left: 200px;
+    margin-right: 250px;
+    border-radius: 4px;
+}
+
+#input2 {
+    border: 2px solid white;
+    height: 33px;
+    width: 180px;
+    border-radius: 10px 0px 0px 10px;
+
+}
+
+#input1 {
+    height: 40px;
+    width: 70px;
+    margin-left: -3px;
+    border: 2px solid #d08398;
+    border-radius: 0px 10px 10px 0px;
+    background-color: #d08398;
+}
+
+/*Say Hi & Get in touch section*/
+.say {
+    text-align: center;
+}
+
+.socialmidea {
+    text-align: center;
+    font-size: 20px;
+}
+
+.socialmidea i {
+    border: 2px solid #767676;
+    padding: 20px;
+    border-radius: 50%;
+    margin: 5px;
+    color: white;
+    background-color: #767676;
+}
+
+.socialmidea i:hover {
+    background-color: #d08398;
+    border: 2px solid #d08398;
+}
+
+/*footer creation section*/
+.footer {
+    background-color: #e1dede;
+    height: 40px;
+}
+
+.footer ul {
+    list-style-type: none;
+    display: flex;
+    text-align: center;
+    margin-left: 430px;
+    border: 2px solid #d08398;
+    height: 40px;
+    border: none;
+
+
+}
+
+.footer li {
+    padding-top: 10px;
+    margin-left: 40px
+}
+
+.footer li:hover {
+    background-color: #d08398;
+}
+
+.footer a {
+    color: black;
+    text-decoration: none;
+}
+
+/* start login page css*/
+.backgroundimage {
+    position: relative;
+}
+
+.INVENTORY {
+    position: absolute;
+    text-align: center;
+    color: #d08398;
+    top: 80px;
+    left: 605px
+}
+
+.INVENTORY h1 {
+    font-size: 70px;
+}
+
+.INVENTORY h2 {
+    border-bottom: 3px solid #d08398;
+    margin-top: -40px;
+    padding-bottom: 10px;
+}
+
+.layer2 {
+    position: absolute;
+    background-color: black;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    opacity: 0.5;
+}
+
+.Login {
+    position: absolute;
+    top: 300px;
+    left: 600px;
+    width: 450px;
+    height: 280px;
+    border: 2px solid white;
+    border-radius: 2%;
+    padding-top: 40px;
+
+}
+
+.Login label {
+    color: white;
+    margin-left: 70px;
+
+}
+
+.Login input {
+    margin-left: 70px;
+    height: 30px;
+    width: 300px;
+    border: 2px solid #d08398;
+    border-radius: 4px;
+}
+
+#Login2 {
+    background-color: #d08398;
+}
+
+.layer3 {
+    position: absolute;
+    top: 300px;
+    left: 600px;
+    width: 450px;
+    height: 320px;
+    border: 2px solid white;
+    border-radius: 2%;
+    background-color: black;
+    opacity: 0.5;
+
+}
+
+/*dashboard section creation css*/
+.main {
+    display: flex;
+    width: 100%;
+}
+
+.bgg1 {
+    background-color: #1f1f1f;
+    height: 262px;
+    width: 350px;
+    margin-top: -50px;
+    margin-left: -7px;
+}
+
+#ims1 {
+    color: #f88eb0;
+    margin-top: 23px;
+    margin-left: 100px;
+    font-size: 80px;
+    padding-top: 30px;
+}
+
+#mona1 {
+    color: white;
+    margin-left: 15px;
+    margin-top: 7px;
+}
+
+#mona {
+    display: flex;
+
+}
+
+#img1 {
+    border-radius: 50%;
+    border: 2px solid #f88eb0;
+    margin-left: 30px;
+    margin-top: -20px;
+}
+
+#bgg2 {
+    background-color: #2c2c2c;
+    color: white;
+    height: 580px;
+    margin-top: -16px;
+    margin-left: -7px;
+}
+
+#bgg2 ul {
+    list-style-type: none;
+}
+
+#bgg2 ul i {
+    font-size: 25px;
+    width: 60px;
+    text-align: center;
+    padding: 5px;
+    margin-left: -25px;
+}
+
+#bgg2 ul li {
+    margin-left: -30px;
+    margin-top: 3px;
+}
+
+#bgg2 a {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.right {
+    display: flex;
+    background-color: #f0f0f0;
+    justify-content: space-between;
+    margin-top: -8px;
+    height: 40px;
+    width: 100%;
+    /* margin-top: -26px; */
+}
+
+#bar {
+    font-size: 30px;
+    margin-left: 10px;
+    margin-top: 4px;
+}
+
+#Logout {
+    display: flex;
+    padding-right: 30px;
+}
+
+#Logout i {
+    font-size: 14px;
+    margin-top: 13px;
+}
+
+.log {
+    margin-top: -19px;
+    margin-left: 20px;
+}
+
+ul ul {
+    padding-left: 20px;
+    display: none;
+}
+
+#userSubmenu li {
+    margin: 5px 0;
+}
+
+ul ul.show {
+    display: block;
+}
+
+ul ul.show1 {
+    display: block;
+}
+
+/*create user css */
+#create {
+    text-align: center;
+    display: flex;
+    margin-left: 340px;
+    margin-top: -15px;
+    padding-left: 5px;
+}
+
+.adduser {
+    margin-left: 342px;
+    margin-top: -15px;
+    height: 740px;
+    width: 550px;
+    padding-left: 25px;
+    padding-top: 30px;
+    background-color: #f5f6f8;
+    border-radius: 4px;
+}
+
+.adduser input {
+    width: 300%;
+    border: 2px solid #aad8f1;
+    border-radius: 4px;
+    height: 28px
+}
+
+#create i {
+    font-size: 25px;
+    margin-top: 16px;
+    border-left: 2px solid black;
+    padding-left: 10px;
+    color: #f88eb0;
+    border-color: #f88eb0;
+
+}
+
+#create h3 {
+    color: #f88eb0;
+}
+
+input {
+    width: 100%;
+    border: 2px solid #aad8f1;
+    border-radius: 4px;
+    height: 28px
+}
+
+p {
+    margin-top: -5px;
+}
+
+#PERMISSIONS #View {
+    margin-left: 20px;
+}
+
+/*#views td{
+    padding-left: 20px;
+}*/
+#PERMISSIONS1 {
+    height: 30PX;
+}
+
+#View {
+    border: 2px solid #e0e0e0;
+    width: 80px;
+    background-color: #e0e0e0;
+    text-align: center;
+}
+
+#button1 {
+    height: 40px;
+    width: 150px;
+    background-color: #f38eb1;
+    border-color: #f38eb1;
+    margin-left: 360px;
+}
+
+hr {
+    width: 500%;
+}
+
+/*supplier creation section css*/
+.Supplier {
+    text-align: center;
+    display: flex;
+    margin-left: 216px;
+    margin-top: -15px;
+    padding-left: 5px;
+}
+
+.Supplier i {
+    font-size: 25px;
+    margin-top: 16px;
+    border-left: 2px solid black;
+    padding-left: 10px;
+    color: #f88eb0;
+    border-color: #f88eb0;
+}
+
+.Supplier h3 {
+    color: #f88eb0;
+}
+
+.addsuppliers {
+    margin-left: 216px;
+    margin-top: -15px;
+    height: 270px;
+    width: 550px;
+    padding-left: 25px;
+    padding-top: 30px;
+    background-color: #f5f6f8;
+    border-radius: 4px;
+}
+
+.addsuppliers input {
+    margin-top: 10px;
+}
+
+#button2 {
+    height: 40px;
+    width: 150px;
+    background-color: #f38eb1;
+    border-color: #f38eb1;
+    margin-left: 360px;
+    margin-top: 10px;
+}
+
+/*add product section creation css*/
+.bgg3 {
+    margin-top: -15px;
+    height: 465px;
+    width: 550px;
+    padding-left: 25px;
+    padding-top: 30px;
+    background-color: #f5f6f8;
+    margin-left: 219px;
+}
+
+#pname {
+    width: 100%;
+    border: 2px solid #aad8f1;
+    border-radius: 4px;
+    height: 28px
+}
+
+#amount {
+    width: 100%;
+    border: 2px solid #aad8f1;
+    border-radius: 4px;
+    height: 28px
+}
+
+#DESCRIPTION {
+    width: 100%;
+    border: 2px solid #aad8f1;
+    border-radius: 4px;
+    height: 80px
+}
+
+#SupplierS {
+    width: 100%;
+    border: 2px solid #aad8f1;
+    border-radius: 4px;
+    height: 80px
+}
+
+#file {
+    width: 100%;
+    border: 2px solid #aad8f1;
+    border-radius: 4px;
+    height: 35px;
+    background-color: white;
+    padding-top: 10px;
+    padding-left: 10px;
+}
+
+#button3 {
+    height: 40px;
+    width: 150px;
+    background-color: #f38eb1;
+    border-color: #f38eb1;
+    margin-left: 375px;
+    margin-top: 8px;
+}
+
+/*list of user css*/
+#list {
+    color: #f88eb0;
+}
+
+#listuser h2 {
+    border-left: 2px solid #f88eb0;
+}
+
+#listuser i {
+    padding-left: 10px;
+}
+
+#viewuser table,
+#viewuser th,
+#viewuser td {
+    border: 2px solid black;
+}
+
+#viewuser {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+#USERS {
+    color: #f88eb0;
+    text-align: right;
+}
+
+/*list of suppliers css*/
+#list2 {
+    color: #f88eb0;
+}
+
+#lsuppliers {
+    color: #f88eb0;
+}
+
+#lsuppliers h2 {
+    border-left: 2px solid #f88eb0;
+}
+
+#lsuppliers i {
+    padding-left: 10px;
+}
+
+#ltable table,
+#ltable th,
+#ltable td {
+    border: 2px solid black;
+}
+
+#ltable {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+#lsuppliers2 {
+    color: #f88eb0;
+    text-align: right;
+}
+
+/*list of the products css*/
+#plist {
+    color: #f88eb0;
+}
+
+#plist h2 {
+    border-left: 2px solid #f88eb0;
+}
+
+#plist i {
+    padding-left: 10px;
+}
+
+#protable table,
+#protable th,
+#protable td {
+    border: 2px solid black;
+}
+
+#protable {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.containerDiv {
+    width: 100%;
+}

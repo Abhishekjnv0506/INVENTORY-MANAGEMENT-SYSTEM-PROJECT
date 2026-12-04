@@ -1,0 +1,178 @@
+<?php
+session_start(); // Required to access $_SESSION
+include 'showdata.php';
+require('fpdf186/fpdf.php');
+
+class PDF extends FPDF
+{
+    function __construct()
+    {
+        parent::__construct('L');
+    }
+    function FancyTable($headers, $data)
+    {
+        // Colors, line width and bold font
+        $this->SetFillColor(255, 0, 0);
+        $this->SetTextColor(255);
+        $this->SetDrawColor(128, 0, 0);
+        $this->SetLineWidth(.3);
+        $this->SetFont('', 'B');
+        $width_sum = 0;
+        $header_keys = array_keys($headers);
+        $values = array_values($headers);
+
+        for ($i = 0; $i < count($headers); $i++) {
+            $this->Cell($values[$i]['width'], 7, $header_keys[$i], 1, 0, 'C', true);
+            $width_sum += $values[$i]['width'];
+        }
+        $this->Ln();
+        // Color and font restoration
+        $this->SetFillColor(224, 235, 255);
+        $this->SetTextColor(0);
+        $this->SetFont('');
+
+        $img_pos_y = $this->GetY();
+        foreach ($data as $row) {
+            foreach ($header_keys as $header_key) {
+                $content = $row[$header_key]['content'];
+                $width = $headers[$header_key]['width'];
+                $align = $row[$header_key]['align'];
+
+                if ($header_key == 'img') {
+                    $content = is_null($content) || $content === '' ? 'No Image' :
+                        $this->Image('../public/uploads/' . $content, 30, $img_pos_y + 2, 25, 25);
+                }
+                $this->Cell($width, 30, $content, 'LRTB', 0, $align);
+            }
+            $this->Ln();
+            $img_pos_y += 30;
+        }
+       $this->Cell($width_sum, 0, '', 'T');
+    }
+}
+$pdf = new PDF();
+$type = $_GET['report'];
+$report_header = [
+    'product' => 'Product Report',
+    'supplier' => 'Supplier Report'
+];
+//Export Product Pdf
+if ($type === "product") {
+    $header = [
+        'id' => ['width' => 10],
+        'img' => ['width' => 45],
+        'product_name' => ['width' => 50],
+        'stock' => ['width' => 20],
+        'created_by' => ['width' => 40],
+        'created_at' => ['width' => 55],
+        'updated_at' => ['width' => 55]
+    ];
+    $product_data = $_SESSION['products'];
+    $user_name = $_SESSION['username'];
+    $data = [];
+    foreach ($product_data as $product) {
+        $product['created_by'] = $user_name;
+        $data[] = [
+            'id' => [
+                'content' => $product['id'],
+                'align' => 'C'
+            ],
+            'img' => [
+                'content' => $product['img'],
+                'align' => 'C'
+            ],
+            'product_name' => [
+                'content' => $product['product_name'],
+                'align' => 'C'
+            ],
+            'stock' => [
+                'content' => number_format($product['stock']),
+                'align' => 'C'
+            ],
+            'created_by' => [
+                'content' => $product['created_by'],
+                'align' => 'L'
+            ],
+            'created_at' => [
+                'content' => date('M d, Y h:i:s A', strtotime($product['created_at'])),
+                'align' => 'L'
+            ],
+            'updated_at' => [
+                'content' => date('M d, Y h:i:s A', strtotime($product['updated_at'])),
+                'align' => 'L'
+            ]
+        ];
+    }
+
+    // Generate PDF
+    $pdf->SetFont('Arial', '', 20);
+    $pdf->AddPage();
+    $pdf->Cell(120);
+    $pdf->Cell(30, 10, $report_header[$type], 0, 0, 'C');
+    $pdf->SetFont('Arial', '', 10);
+
+    $pdf->Ln();
+    $pdf->Ln();
+    $pdf->FancyTable($header, $data);
+    $pdf->Output();
+}
+//Export supplier Pdf
+if ($type === "supplier") {
+    $header = [
+        'id' => ['width' => 10],
+        'supplier_name' => ['width' => 40],
+        'supplier_location' => ['width' => 45],
+        'email' => ['width' => 50],
+        'created_by' => ['width' => 35],
+        'created_at' => ['width' => 50],
+        'updated_at' => ['width' => 50]
+    ];
+    $supplier_data = $_SESSION['supplier'];
+    $user_name = $_SESSION['username'];
+    $data = [];
+    foreach ($supplier_data as $supplier) {
+        $supplier['created_by'] = $user_name;
+        $data[] = [
+            'id' => [
+                'content' => $supplier['id'],
+                'align' => 'C'
+            ],
+            'supplier_name' => [
+                'content' => $supplier['supplier_name'],
+                'align' => 'C'
+            ],
+            'supplier_location' => [
+                'content' => $supplier['supplier_location'] == "" ? "N/A" : $supplier['supplier_location'],
+
+                'align' => 'C'
+            ],
+            'email' => [
+                'content' => $supplier['email'],
+                'align' => 'C'
+            ],
+            'created_by' => [
+                'content' => $supplier['created_by'],
+                'align' => 'L'
+            ],
+            'created_at' => [
+                'content' => date('M d, Y h:i:s A', strtotime($supplier['created_at'])),
+                'align' => 'L'
+            ],
+            'updated_at' => [
+                'content' => date('M d, Y h:i:s A', strtotime($supplier['updated_at'])),
+                'align' => 'L'
+            ]
+        ];
+    }
+
+    // Generate PDF
+    $pdf->SetFont('Arial', '', 20);
+    $pdf->AddPage();
+    $pdf->Cell(120);
+    $pdf->Cell(30, 10, $report_header[$type], 0, 0, 'C');
+    $pdf->SetFont('Arial', '', 10);
+    $pdf->Ln();
+    $pdf->Ln();
+    $pdf->FancyTable($header, $data);
+    $pdf->Output();
+}
